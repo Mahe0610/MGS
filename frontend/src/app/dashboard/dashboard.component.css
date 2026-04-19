@@ -1,0 +1,64 @@
+.dashboard {
+  padding: 1.5rem;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(59, 130, 246, 0.18), transparent 30%),
+    radial-gradient(circle at 90% 90%, rgba(16, 185, 129, 0.12), transparent 35%);
+}
+.card { padding: 1.4rem; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.4rem; }
+.top h2 { margin-bottom: 0.2rem; }
+.top p { margin: 0; color: #64748b; }
+.brand-mark { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; }
+.logo-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.logo-text { font-size: 0.82rem; font-weight: 700; color: #1e3a8a; letter-spacing: 0.02em; }
+
+.search-wrap { display: flex; gap: 0.6rem; margin: 1rem 0; }
+.search-wrap input { flex: 1; min-width: 260px; }
+
+.grid-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.7rem;
+  text-align: left;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+th { background: #f8fafc; position: sticky; top: 0; z-index: 1; }
+tbody tr:hover { background: #f8fbff; }
+
+th.salary-col, td.salary-col { min-width: 110px; }
+th.export-col, td.export-col,
+th.manage-col, td.manage-col { min-width: 180px; }
+
+.table-actions {
+  display: flex;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+select, input { border: 1px solid #cbd5e1; border-radius: 8px; padding: 0.45rem; }
+.actions { display: flex; gap: 0.5rem; }
+.danger { background: #ef4444; color: #fff; }
+
+.edit-box { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+.edit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.6rem; }
+.error { color: #dc2626; margin-top: 0.7rem; }
+
+@media (max-width: 760px) {
+  .top { flex-direction: column; align-items: flex-start; }
+  .search-wrap { flex-direction: column; }
+  .search-wrap input { min-width: 100%; }
+  .table-actions { flex-wrap: wrap; }
+}

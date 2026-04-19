@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs",
+    "\\Models"
+  ],
+  "SelectedNode": "\\DTOs\\EmployeeCreateRequest.cs",
+  "PreviewInSolutionExplorer": false
+}
